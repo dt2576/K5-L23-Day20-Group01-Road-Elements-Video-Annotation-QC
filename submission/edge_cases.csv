@@ -1,0 +1,3 @@
+ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC001,c01,001,traffic_light có box timer đếm ngược thời gian đèn,thêm box timer cho class traffic_light,B,,CR001,approved
+EC002,c02,001,chỉ có một lane duy nhất trong làn đường hẹp một chiều,thêm thuộc tính 'middle' cho class lane,C,,CR002,approved
