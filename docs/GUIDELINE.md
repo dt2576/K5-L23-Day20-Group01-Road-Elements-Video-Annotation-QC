@@ -23,7 +23,7 @@ Schema dưới đây giữ nguyên 5 class của guideline và đồng bộ vớ
 | | | | `kind` | `single`, `double` |
 | `drivable` | Polygon | Phần mặt đường xe đi được nếu đường trống | `area_type` | `direct`, `alternative` |
 | `traffic_light` | Rectangle | Cả vỏ cụm đèn, hộp sát mép | `color` | `red`, `yellow`, `green`, `off`, `unknown` |
-| | | | `type` | `vehicle`, `pedestrian`, `beacon` |
+| | | | `type` | `vehicle`, `pedestrian`, `beacon`, `timer` |
 | `traffic_sign` | Rectangle | Cả tấm biển, hộp sát mép | `group` | `prohibitory`, `mandatory`, `warning`, `information`, `supplementary`, `other` |
 | `crosswalk` | Polygon | Cả vùng vạch kẻ sang đường, một polygon bao các vạch | Không có | — |
 
@@ -31,11 +31,13 @@ Cờ `occluded` được xử lý theo khả năng dựng sẵn của CVAT khi c
 
 ### 3. Annotation Rules
 
-- **Lane:** Vẽ đường theo tâm vạch thực tế, không tự tạo vạch khi mặt đường không có vạch.
+- **Lane:** Vẽ đường theo tâm vạch thực tế, không tự tạo vạch khi mặt đường không có vạch. **Chú ý**: **Mũi tên** trên nhãn lane chỉ về đúng hướng xe đang di chuyển.
 - **Drivable:** Xác định vùng đường xe có thể chạy được; không mở rộng tùy ý sang vỉa hè hoặc khu vực ngoài đường.
-- **Traffic light:** Bounding box ôm sát đối tượng đèn. Gán màu theo trạng thái quan sát được.
-- **Traffic sign:** Bounding box ôm sát phần mặt biển báo. Phân loại theo nhóm biển quy định.
+- **Traffic light:** Bounding box ôm sát hộp đèn. Gán màu theo trạng thái quan sát được. **Chú ý** nếu đèn giao thông có timer thì gắn box riêng so với đèn báo chính.
+- **Traffic sign:** Bounding box ôm sát phần mặt biển báo. Phân loại theo nhóm biển quy định. Chỉ gắn biển báo giao thông, **Không** gắn biển tên phố.
 - **Crosswalk:** Gán vùng vạch qua đường có thể xác định được, không tự suy diễn hình dạng khi thiếu bằng chứng.
+- **Vật thể nhỏ:** Không gắn những vật thể nhỏ (chiều cao < 15px).
+
 
 ### 4. Temporal Consistency Rules
 
@@ -59,7 +61,7 @@ Không gán nhãn tại:
 ### 6. Open Edge Cases
 
 - Vạch đường mờ hoặc bị che khuất hoàn toàn.
-- Đèn giao thông bị chói sáng, không xác định được màu.
+- Ảnh mờ, đèn giao thông bị chói sáng, không xác định hộp đèn.
 - Biển báo quá nhỏ hoặc bị che khuất.
 - Ranh giới drivable trong hẻm không có vạch.
 - Crosswalk chỉ xuất hiện một phần trong khung hình.
@@ -78,3 +80,4 @@ Mỗi lần cập nhật guideline phải thêm một dòng mới vào bảng d�
 |---|---|---|---|---|
 | v0.0 | 4/12/2026 | Bản khởi tạo: scope, label schema (lane, drivable, traffic_light, traffic_sign, crosswalk), annotation rules, temporal rules T01–T05, ignore regions, open edge cases, change control. | Guideline Owner | Draft – chờ Round 1 |
 | v0.1 | 4/12/2026 | Cập nhật Label Schema của 5 class bao gồm: `lane` (position, style, color, kind), `drivable` (area_type), `traffic_light` (color, type), `traffic_sign` (group), `crosswalk` (không có attribute). | Guideline Owner | Draft – chờ Round 1 |
+| v0.2 | 4/12/2026 | Bổ sung giá trị `timer` cho thuộc tính `traffic_light.type` trong guideline và `submission/cvat_labels/guideline_v0/labels.json`; bổ sung quy tắc tách box cho timer, hướng mũi tên trên nhãn `lane`, chỉ gán biển báo giao thông, ngưỡng bỏ qua vật thể nhỏ dưới 15 px, và cập nhật edge case cho ảnh mờ/đèn chói. | Guideline Owner | Draft – chờ Round 1 |

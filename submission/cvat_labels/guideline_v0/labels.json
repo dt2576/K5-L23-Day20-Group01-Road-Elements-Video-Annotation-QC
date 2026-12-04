@@ -65,7 +65,7 @@
         "mutable": false,
         "input_type": "select",
         "default_value": "vehicle",
-        "values": ["vehicle", "pedestrian", "beacon"]
+        "values": ["vehicle", "pedestrian", "beacon", "timer"]
       }
     ]
   },
