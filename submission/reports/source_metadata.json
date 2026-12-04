@@ -364,7 +364,13 @@
         "first_frame": "c05_001.jpg",
         "last_frame": "c05_020.jpg",
         "scene": "đường có vạch rõ, nhiều biển báo, phía trước có giao lộ có đèn",
-        "conditions": "ban ngày, trời có mây"
+        "conditions": "ban ngày, trời có mây (nghi buổi sáng, chưa xác minh)",
+        "time_of_day_report": {
+          "period": "buổi sáng",
+          "source": "Thông tin tạm thời từ nhóm do Trại cung cấp",
+          "verified": false,
+          "confirmed_observation": "ban ngày"
+        }
       },
       {
         "clip_id": "c06",
@@ -378,7 +384,13 @@
         "first_frame": "c06_001.jpg",
         "last_frame": "c06_020.jpg",
         "scene": "giao lộ có đèn, vạch làn bị xe che một phần",
-        "conditions": "ban ngày, trời nắng"
+        "conditions": "ban ngày, trời nắng (nghi buổi chiều, chưa xác minh)",
+        "time_of_day_report": {
+          "period": "buổi chiều",
+          "source": "Thông tin tạm thời từ nhóm do Trại cung cấp",
+          "verified": false,
+          "confirmed_observation": "ban ngày"
+        }
       },
       {
         "clip_id": "c07",
@@ -392,7 +404,13 @@
         "first_frame": "frame_001.jpg",
         "last_frame": "frame_020.jpg",
         "scene": "giao lộ có đèn, đường có vạch rõ",
-        "conditions": "ban ngày, trời có mây"
+        "conditions": "ban ngày, trời có mây (nghi buổi sáng, chưa xác minh)",
+        "time_of_day_report": {
+          "period": "buổi sáng",
+          "source": "Thông tin tạm thời từ nhóm do Trại cung cấp",
+          "verified": false,
+          "confirmed_observation": "ban ngày"
+        }
       },
       {
         "clip_id": "c08",
