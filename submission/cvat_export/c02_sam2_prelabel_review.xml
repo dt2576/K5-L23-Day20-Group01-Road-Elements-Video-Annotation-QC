@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>0</id>
+      <name>c02_sam2_prelabel_review</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <bugtracker />
+      <created>2026-12-04T15:22:35.335090+00:00</created>
+      <updated>2026-12-04T15:22:35.335106+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>0</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url />
+        </segment>
+      </segments>
+      <owner>
+        <username />
+        <email />
+      </owner>
+      <assignee />
+      <labels>
+        <label>
+          <name>drivable</name>
+          <attributes />
+        </label>
+      </labels>
+    </task>
+  </meta>
+  <track id="0" label="drivable" source="auto">
+    <polygon frame="0" points="302,719;1194,719;1080,634;719,400;637,370;575,389;535,425;473,510;312,662" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="1" points="173,718;1279,719;1279,693;805,433;690,385;616,372;606,386;577,392;502,471;289,640;217,676" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="2" points="335,713;337,719;1106,715;1092,705;1091,642;1070,593;1010,567;977,534;801,439;747,400;665,372;617,367;585,371;572,382;556,424;459,561" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="3" points="360,717;1279,719;1279,644;799,417;642,364;629,398;607,397;597,384;533,507;482,552" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="4" points="415,715;1279,719;1279,632;1115,549;1067,539;1044,513;807,398;681,357;623,375;573,477" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="5" points="475,707;478,719;1279,719;1279,654;1087,561;918,462;833,426;760,374;675,376;642,384;625,448;513,665" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="6" points="361,710;363,719;1279,719;1279,700;1262,697;1132,604;1077,587;1062,564;976,514;921,462;730,372;684,366;677,380;658,377;617,406" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="7" points="220,715;1119,717;902,526;702,366;668,350;649,377;610,377;440,538;427,562;362,590" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="8" points="272,715;1279,719;1279,703;1152,622;1002,550;719,385;656,360;647,381;589,394;505,494;431,552;412,555;316,652" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="9" points="386,714;1279,719;1279,645;1162,605;965,485;888,455;847,455;833,427;718,371;682,363;678,380;661,389;647,363;613,395;574,484;432,645" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="10" points="427,717;1279,719;1279,652;1075,553;1017,507;696,360;683,361;678,386;667,389;650,360" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="11" points="414,716;1279,719;1279,649;1186,598;1073,565;914,460;686,355;688,381;671,390;664,382;670,350;661,350;589,445;560,524;485,600" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="12" points="392,715;1279,719;1279,615;1122,542;1096,536;1078,550;1062,548;1032,508;690,339;568,492;535,519;484,593;445,627;433,672" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="13" points="415,716;1279,719;1279,628;1238,612;1172,566;1082,540;989,482;784,382;749,343;717,361;714,401;697,401;682,372;546,495" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="14" points="396,717;1279,719;1279,611;1146,536;1072,528;1028,490;894,428;823,405;753,406;745,386;757,355;707,361;710,392;701,403;685,404;674,383;597,450;573,492;537,522;517,559;437,650" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="15" points="353,714;1279,719;1279,637;1202,604;1128,556;1072,543;1024,505;807,403;762,372;709,361;711,403;701,413;681,409;676,383;653,394;556,525" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="16" points="498,714;1279,719;1279,619;1118,542;1057,530;1005,492;959,473;927,491;897,486;867,434;801,404;750,366;722,361;705,370;703,403;694,409;651,394;587,477;547,555" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="17" points="513,715;1279,719;1279,603;1082,548;1066,530;1002,505;884,443;866,423;766,366;741,361;723,386;692,375;659,397" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="18" points="561,715;1279,719;1279,534;1194,453;1152,458;1107,429;1042,429;997,461;856,482;763,408;755,356;722,355;682,376;661,401" outside="0" occluded="0" keyframe="1" z_order="0" />
+    <polygon frame="19" points="471,716;1270,719;1257,702;936,496;837,412;762,373;748,354;711,370;692,367;641,417;602,480;588,521;532,603;500,678" outside="0" occluded="0" keyframe="1" z_order="0" />
+  </track>
+</annotations>
