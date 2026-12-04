@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>32</id>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 15:46:00.465029+00:00</created>
+      <updated>2026-12-04 15:54:05.094701+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>32</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>http://localhost:8080/api/jobs/32/dataset/export/api/jobs/32</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>tronghung</username>
+        <email>ngtronghung04@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>traffic_light</name>
+          <color>#FF0000</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-04 15:54:42.374624+00:00</dumped>
+  </meta>
+  <image id="0" name="nhom1_giao_lo_001.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="812.59" ytl="322.79" xbr="835.83" ybr="364.48" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="645.40" ytl="372.00" xbr="671.00" ybr="388.32" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="nhom1_giao_lo_002.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="824.34" ytl="315.64" xbr="847.58" ybr="357.34" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="924.02" ytl="422.43" xbr="938.32" ybr="436.73" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="646.72" ytl="370.23" xbr="672.32" ybr="386.56" z_order="0">
+    </box>
+  </image>
+  <image id="2" name="nhom1_giao_lo_003.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="829.52" ytl="309.27" xbr="852.76" ybr="350.96" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="931.68" ytl="421.92" xbr="945.97" ybr="436.22" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="646.72" ytl="368.03" xbr="672.32" ybr="384.35" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="nhom1_giao_lo_004.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="845.23" ytl="306.07" xbr="864.42" ybr="347.76" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="937.29" ytl="420.89" xbr="951.59" ybr="435.71" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="646.72" ytl="366.26" xbr="672.32" ybr="382.59" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="nhom1_giao_lo_005.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="853.97" ytl="298.37" xbr="873.16" ybr="340.06" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="943.91" ytl="419.12" xbr="958.21" ybr="433.94" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="646.72" ytl="365.82" xbr="672.32" ybr="382.15" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="nhom1_giao_lo_006.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="869.14" ytl="295.96" xbr="888.33" ybr="337.66" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="952.30" ytl="417.80" xbr="966.59" ybr="432.62" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="647.61" ytl="363.61" xbr="673.21" ybr="379.94" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="nhom1_giao_lo_007.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="882.83" ytl="285.55" xbr="902.02" ybr="327.24" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="961.12" ytl="417.58" xbr="975.42" ybr="432.40" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="649.15" ytl="360.74" xbr="674.75" ybr="377.07" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="872.19" ytl="383.03" xbr="890.28" ybr="400.68" z_order="0">
+    </box>
+  </image>
+  <image id="7" name="nhom1_giao_lo_008.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="903.17" ytl="273.13" xbr="922.36" ybr="314.82" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="969.95" ytl="417.36" xbr="984.25" ybr="432.18" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="650.70" ytl="357.88" xbr="676.30" ybr="374.20" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="890.28" ytl="382.15" xbr="908.40" ybr="398.00" z_order="0">
+    </box>
+  </image>
+  <image id="8" name="nhom1_giao_lo_009.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="925.40" ytl="259.80" xbr="945.06" ybr="307.61" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="979.66" ytl="416.17" xbr="993.95" ybr="430.99" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="650.69" ytl="356.55" xbr="676.29" ybr="372.88" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="912.23" ytl="375.00" xbr="930.36" ybr="390.85" z_order="0">
+    </box>
+  </image>
+  <image id="9" name="nhom1_giao_lo_010.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="950.42" ytl="248.57" xbr="970.07" ybr="296.37" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="932.31" ytl="367.38" xbr="954.17" ybr="387.47" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="939.19" ytl="421.49" xbr="953.49" ybr="436.31" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="654.38" ytl="352.86" xbr="679.99" ybr="370.76" z_order="0">
+    </box>
+  </image>
+  <image id="10" name="nhom1_giao_lo_011.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="981.56" ytl="229.17" xbr="1008.40" ybr="285.70" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="958.46" ytl="350.77" xbr="987.50" ybr="385.40" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="658.08" ytl="349.17" xbr="683.68" ybr="368.65" z_order="0">
+    </box>
+  </image>
+  <image id="11" name="nhom1_giao_lo_012.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="1018.50" ytl="198.41" xbr="1052.10" ybr="298.70" rotation="353.70" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="993.32" ytl="345.30" xbr="1022.80" ybr="377.60" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="661.77" ytl="345.48" xbr="687.37" ybr="366.53" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="nhom1_giao_lo_013.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="1067.03" ytl="173.80" xbr="1100.63" ybr="274.09" rotation="356.30" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1038.40" ytl="335.02" xbr="1064.70" ybr="364.90" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="664.14" ytl="342.05" xbr="689.74" ybr="363.10" z_order="0">
+    </box>
+  </image>
+  <image id="13" name="nhom1_giao_lo_014.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="1120.67" ytl="133.29" xbr="1183.69" ybr="254.82" rotation="356.30" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1095.21" ytl="320.96" xbr="1123.32" ybr="350.36" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="666.51" ytl="338.63" xbr="692.11" ybr="359.67" z_order="0">
+    </box>
+  </image>
+  <image id="14" name="nhom1_giao_lo_015.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="1194.80" ytl="80.60" xbr="1257.73" ybr="221.78" rotation="356.30" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1164.67" ytl="308.48" xbr="1194.60" ybr="337.40" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="668.88" ytl="335.20" xbr="694.48" ybr="356.25" z_order="0">
+    </box>
+  </image>
+  <image id="15" name="nhom1_giao_lo_016.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="1255.32" ytl="290.11" xbr="1280.00" ybr="319.03" z_order="0">
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="668.88" ytl="334.02" xbr="698.34" ybr="355.07" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="nhom1_giao_lo_017.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="668.88" ytl="332.83" xbr="702.20" ybr="353.88" z_order="0">
+    </box>
+  </image>
+  <image id="17" name="nhom1_giao_lo_018.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="668.88" ytl="332.83" xbr="708.70" ybr="353.88" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="nhom1_giao_lo_019.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="669.47" ytl="327.52" xbr="711.69" ybr="348.57" z_order="0">
+    </box>
+  </image>
+  <image id="19" name="nhom1_giao_lo_020.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="673.02" ytl="322.79" xbr="715.24" ybr="343.84" z_order="0">
+    </box>
+  </image>
+</annotations>
