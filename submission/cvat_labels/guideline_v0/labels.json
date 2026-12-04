@@ -9,7 +9,7 @@
         "mutable": false,
         "input_type": "select",
         "default_value": "L1",
-        "values": ["L1", "R1", "L2", "R2", "other"]
+        "values": ["L1", "R1", "L2", "R2", "middle", "other"]
       },
       {
         "name": "style",
