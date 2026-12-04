@@ -1,0 +1,71 @@
+# ROAD ELEMENTS – VIDEO ANNOTATION GUIDELINE
+
+**Version:** v0.0
+**Dataset:** Vietnam Traffic Video
+**Tool:** CVAT
+**Owner:** borisbrjch
+
+### 1. Scope
+
+Gán nhãn các phần tử đường bộ trên chuỗi frame liên tục. Mỗi clip gồm 20 frame, lấy mẫu ở 5 FPS.
+
+Không gán phương tiện giao thông, người đi bộ hoặc người đi xe đạp.
+
+### 2. Label Schema
+
+| Class | Geometry | Thuộc tính cần đối chiếu Road v2.0 |
+|---|---|---|
+| lane | Polyline | Kiểu vạch, màu vạch, occluded |
+| drivable | Polygon | Theo Road v2.0 |
+| traffic_light | Bounding box | color, occluded |
+| traffic_sign | Bounding box | Nhóm biển, occluded |
+| crosswalk | Theo Road v2.0 | Theo Road v2.0 |
+
+### 3. Annotation Rules
+
+- **Lane:** Vẽ đường theo tâm vạch thực tế, không tự tạo vạch khi mặt đường không có vạch.
+- **Drivable:** Xác định vùng đường xe có thể chạy được; không mở rộng tùy ý sang vỉa hè hoặc khu vực ngoài đường.
+- **Traffic light:** Bounding box ôm sát đối tượng đèn. Gán màu theo trạng thái quan sát được.
+- **Traffic sign:** Bounding box ôm sát phần mặt biển báo. Phân loại theo nhóm biển quy định.
+- **Crosswalk:** Gán vùng vạch qua đường có thể xác định được, không tự suy diễn hình dạng khi thiếu bằng chứng.
+
+### 4. Temporal Consistency Rules
+
+- **T01 – ID persistence:** Cùng một đối tượng phải giữ nguyên track ID trong suốt clip.
+- **T02 – Occlusion:** Khi đối tượng bị che một phần, đánh dấu occluded. Khi xuất hiện trở lại, giữ ID cũ nếu xác định chắc chắn là cùng đối tượng.
+- **T03 – Track termination:** Kết thúc track khi đối tượng rời khỏi khung hình hoặc không còn xác định được theo quy tắc nối track.
+- **T04 – New track:** Tạo track mới khi xuất hiện đối tượng mới hoặc không thể xác nhận đối tượng xuất hiện lại là đối tượng cũ. Ghi ca không chắc chắn vào edge-case log.
+- **T05 – Attribute consistency:** Chỉ thay đổi thuộc tính tại frame có bằng chứng về sự thay đổi thực tế. Không để xảy ra flicker do lỗi quan sát.
+
+Sử dụng keyframe và interpolation của CVAT, kiểm tra và sửa những frame nội suy sai.
+
+### 5. Ignore Regions
+
+Không gán nhãn tại:
+
+- Timestamp, tốc độ, GPS và chữ in trên video.
+- Nắp capo.
+- Vết bẩn trên kính.
+- Các vùng không thể xác định phần tử đường một cách đáng tin cậy.
+
+### 6. Open Edge Cases
+
+- Vạch đường mờ hoặc bị che khuất hoàn toàn.
+- Đèn giao thông bị chói sáng, không xác định được màu.
+- Biển báo quá nhỏ hoặc bị che khuất.
+- Ranh giới drivable trong hẻm không có vạch.
+- Crosswalk chỉ xuất hiện một phần trong khung hình.
+
+Các trường hợp chưa thống nhất phải được ghi vào edge-case log và xử lý sau Round 1.
+
+### 7. Change Control
+
+Không tự ý thay đổi guideline trong quá trình gán nhãn độc lập. Mọi đề xuất sửa đổi phải có bằng chứng, được coach duyệt và ghi vào changelog trước khi cập nhật guideline v1.
+
+### 8. Changelog
+
+Mỗi lần cập nhật guideline phải thêm một dòng mới vào bảng dưới đây. Không sửa hoặc xóa các dòng cũ.
+
+| Version | Ngày | Thay đổi | Người thực hiện | Trạng thái |
+|---|---|---|---|---|
+| v0.0 | — | Bản khởi tạo: scope, label schema (lane, drivable, traffic_light, traffic_sign, crosswalk), annotation rules, temporal rules T01–T05, ignore regions, open edge cases, change control. | Guideline Owner | Draft – chờ Round 1 |
