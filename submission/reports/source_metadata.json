@@ -173,14 +173,16 @@
       "video_id": "ESAeLT-WZdY",
       "video_file": null,
       "start_time": "00:26:23",
-      "end_time": null
+      "end_time": "00:26:27",
+      "end_time_basis": "start_time + 4 seconds, explicitly requested by Trại"
     },
     {
       "clip_id": "c10",
       "video_id": "xEk8hHKcA3k",
       "video_file": null,
       "start_time": "00:01:35",
-      "end_time": null
+      "end_time": "00:01:39",
+      "end_time_basis": "start_time + 4 seconds, explicitly requested by Trại"
     }
   ],
   "issues": [
@@ -237,20 +239,12 @@
       "issue": "missing_local_filename"
     },
     {
-      "clip": "c09",
-      "issue": "missing_end_time"
-    },
-    {
       "clip": "c10",
       "issue": "standard_youtube_license"
     },
     {
       "clip": "c10",
       "issue": "missing_local_filename"
-    },
-    {
-      "clip": "c10",
-      "issue": "missing_end_time"
     },
     {
       "clip": "c09",
