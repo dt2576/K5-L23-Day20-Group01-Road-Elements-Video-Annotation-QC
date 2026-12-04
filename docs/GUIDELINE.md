@@ -13,13 +13,21 @@ Không gán phương tiện giao thông, người đi bộ hoặc người đi x
 
 ### 2. Label Schema
 
-| Class | Geometry | Thuộc tính cần đối chiếu Road v2.0 |
-|---|---|---|
-| lane | Polyline | Kiểu vạch, màu vạch, occluded |
-| drivable | Polygon | Theo Road v2.0 |
-| traffic_light | Bounding box | color, occluded |
-| traffic_sign | Bounding box | Nhóm biển, occluded |
-| crosswalk | Theo Road v2.0 | Theo Road v2.0 |
+Schema dưới đây giữ nguyên 5 class của guideline và đồng bộ với file `submission/cvat_labels/guideline_v0/labels.json`.
+
+| Class | Geometry | Vẽ gì trên ảnh | Thuộc tính | Giá trị cho phép |
+|---|---|---|---|---|
+| `lane` | Polyline | Một vạch kẻ làn: nối các điểm nằm trên tâm vệt sơn, từ gần xe ra xa | `position` | `L1`, `R1`, `L2`, `R2`, `other` |
+| | | | `style` | `solid`, `dashed` |
+| | | | `color` | `white`, `yellow`, `other` |
+| | | | `kind` | `single`, `double` |
+| `drivable` | Polygon | Phần mặt đường xe đi được nếu đường trống | `area_type` | `direct`, `alternative` |
+| `traffic_light` | Rectangle | Cả vỏ cụm đèn, hộp sát mép | `color` | `red`, `yellow`, `green`, `off`, `unknown` |
+| | | | `type` | `vehicle`, `pedestrian`, `beacon` |
+| `traffic_sign` | Rectangle | Cả tấm biển, hộp sát mép | `group` | `prohibitory`, `mandatory`, `warning`, `information`, `supplementary`, `other` |
+| `crosswalk` | Polygon | Cả vùng vạch kẻ sang đường, một polygon bao các vạch | Không có | — |
+
+Cờ `occluded` được xử lý theo khả năng dựng sẵn của CVAT khi cần, nhưng không khai báo là attribute trong file JSON.
 
 ### 3. Annotation Rules
 
@@ -68,4 +76,5 @@ Mỗi lần cập nhật guideline phải thêm một dòng mới vào bảng d�
 
 | Version | Ngày | Thay đổi | Người thực hiện | Trạng thái |
 |---|---|---|---|---|
-| v0.0 | — | Bản khởi tạo: scope, label schema (lane, drivable, traffic_light, traffic_sign, crosswalk), annotation rules, temporal rules T01–T05, ignore regions, open edge cases, change control. | Guideline Owner | Draft – chờ Round 1 |
+| v0.0 | 4/12/2026 | Bản khởi tạo: scope, label schema (lane, drivable, traffic_light, traffic_sign, crosswalk), annotation rules, temporal rules T01–T05, ignore regions, open edge cases, change control. | Guideline Owner | Draft – chờ Round 1 |
+| v0.1 | 4/12/2026 | Cập nhật Label Schema của 5 class bao gồm: `lane` (position, style, color, kind), `drivable` (area_type), `traffic_light` (color, type), `traffic_sign` (group), `crosswalk` (không có attribute). | Guideline Owner | Draft – chờ Round 1 |
