@@ -49,7 +49,25 @@ Cờ `occluded` được xử lý theo khả năng dựng sẵn của CVAT khi c
 
 Sử dụng keyframe và interpolation của CVAT, kiểm tra và sửa những frame nội suy sai.
 
-### 5. Ignore Regions
+### 5. Quy ước giá trị
+Sử dụng trong `edge_cases.csv`
+`triage` — Phân loại nguyên nhân
+|Giá trị	| Ý nghĩa	| Hướng xử lý |
+|A	| Annotator Error	| Sửa nhãn |
+|B	| Guideline Ambiguity |	Làm rõ quy tắc |
+|C	| Visual Ambiguity	| Bổ sung quy tắc xử lý ca khó|
+|D	| Data Defect	| Ghi nhận lỗi dữ liệu |
+
+`status` — Trạng thái xử lý đề xuất
+|Giá trị	| Ý nghĩa |
+|open	| Mới phát hiện, chưa thảo luận |
+|pending	| Đang chờ xử lý |
+|pending_approval |	Đã gửi change request, chờ coach duyệt |
+|approved	| Thay đổi quy tắc đã được duyệt |
+|resolved	| Đã xử lý và kiểm tra lại |
+|rejected	|Đề xuất thay đổi không được duyệt |
+
+### 6. Ignore Regions
 
 Không gán nhãn tại:
 
@@ -58,7 +76,7 @@ Không gán nhãn tại:
 - Vết bẩn trên kính.
 - Các vùng không thể xác định phần tử đường một cách đáng tin cậy.
 
-### 6. Open Edge Cases
+### 7. Open Edge Cases
 
 - Vạch đường mờ hoặc bị che khuất hoàn toàn.
 - Ảnh mờ, đèn giao thông bị chói sáng, không xác định hộp đèn.
@@ -69,18 +87,12 @@ Không gán nhãn tại:
 
 Các trường hợp chưa thống nhất phải được ghi vào edge-case log và xử lý sau Round 1.
 
-### 7. Change Control
+### 8. Change Control
 
 Không tự ý thay đổi guideline trong quá trình gán nhãn độc lập. Mọi đề xuất sửa đổi phải có bằng chứng, được coach duyệt và ghi vào changelog trước khi cập nhật guideline v1.
 
-### 8. Changelog
+### 9. Changelog
 
-Mỗi lần cập nhật guideline phải thêm một dòng mới vào bảng dưới đây. Không sửa hoặc xóa các dòng cũ.
+Lịch sử thay đổi của guideline được quản lý tại [`submission/changelog.md`](../submission/changelog.md).
 
-| Version | Ngày | Thay đổi | Người thực hiện | Trạng thái |
-|---|---|---|---|---|
-| v0.0 | 4/12/2026 | Bản khởi tạo: scope, label schema (lane, drivable, traffic_light, traffic_sign, crosswalk), annotation rules, temporal rules T01–T05, ignore regions, open edge cases, change control. | Guideline Owner | Draft – chờ Round 1 |
-| v0.1 | 4/12/2026 | Cập nhật Label Schema của 5 class bao gồm: `lane` (position, style, color, kind), `drivable` (area_type), `traffic_light` (color, type), `traffic_sign` (group), `crosswalk` (không có attribute). | Guideline Owner | Draft – chờ Round 1 |
-| v0.2 | 4/12/2026 | Bổ sung giá trị `timer` cho thuộc tính `traffic_light.type` trong guideline và `submission/cvat_labels/guideline_v0/labels.json`; bổ sung quy tắc tách box cho timer, hướng mũi tên trên nhãn `lane`, chỉ gán biển báo giao thông, ngưỡng bỏ qua vật thể nhỏ dưới 15 px, và cập nhật edge case cho ảnh mờ/đèn chói. | Guideline Owner | Draft – chờ Round 1 |
-| v0.3 | 4/12/2026 | Làm rõ phạm vi của `lane`: chỉ gán vạch phân cách các tuyến/làn xe; không gán vạch sát lề hoặc vỉa hè vì đó là `road_curb`. Giữ nguyên quy tắc vẽ theo tâm vạch và hướng mũi tên theo hướng xe di chuyển. | Guideline Owner | Draft – chờ Round 1 |
-| v0.4 | 4/12/2026 | Bổ sung cách xử lý lane ở đường hẹp, đường một chiều hoặc trường hợp chỉ có một vùng `drivable`: gán thuộc tính `middle`; các trường hợp chưa rõ dùng `other`, ghi edge-case log và báo Guideline Owner. Bổ sung trường hợp này vào danh sách Open Edge Cases. | Guideline Owner | Draft – chờ Round 1 |
+Mỗi lần cập nhật guideline phải thêm một dòng mới vào changelog. Không sửa hoặc xóa các dòng lịch sử cũ. Chỉ áp dụng thay đổi sau khi có bằng chứng và trạng thái duyệt phù hợp.
