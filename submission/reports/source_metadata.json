@@ -3,7 +3,7 @@
   "retrieved_date": "2026-12-04",
   "license_field": "status.license",
   "date_policy": "recorded_date uses recordingDetails.recordingDate or the explicitly stated recording month. publishedAt is retained separately and never substituted for a recording date.",
-  "source_type_policy": "creative_commons is used only for creativeCommon. youtube records are retained for inventory and are outside the lab allowed source types.",
+  "source_type_policy": "creative_commons is used only for status.license=creativeCommon. youtube identifies standard-license sources retained for inventory; youtube is outside the lab allowed source categories and is not a validity claim.",
   "unique_video_count": 9,
   "clip_count": 10,
   "videos": {
@@ -250,6 +250,192 @@
       "clip": "c09",
       "issue": "duplicate_source_video",
       "duplicates": "c01"
+    },
+    {
+      "clip": "c01-c10",
+      "issue": "frame_sampling_timing_unverified",
+      "detail": "200 still images verified; sampling timestamps and source alignment were not reconstructed."
     }
-  ]
+  ],
+  "source_file_policy": "The four known local video files are already cut clips. CSV start_time and reported end_time refer to the original YouTube video. Their local playback starts at zero; do not seek to source start_time again. Six video filenames remain unknown; frame names do not establish a video filename.",
+  "frame_review": {
+    "reviewed_date": "2026-12-04",
+    "input": "tonghop/c01 through tonghop/c10 supplied by Trại",
+    "total_frames": 200,
+    "file_and_pixel_checks": "All images opened and dimensions, numeric suffix order, SHA-256 file hashes and decoded RGB pixel hashes checked.",
+    "visual_review": "First, middle and last frame of every clip inspected; c05/c07 middle frames additionally viewed at full size.",
+    "timing_limit": "Image count alone does not prove 5 FPS or alignment with the stated original video time interval.",
+    "local_video_files": {
+      "c01": {
+        "filename": "c01.mp4",
+        "kind": "precut_clip",
+        "duration_seconds": 4,
+        "width": 1920,
+        "height": 1080
+      },
+      "c02": {
+        "filename": "c02.mp4",
+        "kind": "precut_clip",
+        "duration_seconds": 4.004,
+        "width": 1920,
+        "height": 1080
+      },
+      "c03": {
+        "filename": "video03.mp4",
+        "kind": "precut_clip",
+        "duration_seconds": 4,
+        "width": 3840,
+        "height": 2160
+      },
+      "c04": {
+        "filename": "video04.mp4",
+        "kind": "precut_clip",
+        "duration_seconds": 4,
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "clips": [
+      {
+        "clip_id": "c01",
+        "count": 20,
+        "dimensions": {
+          "(1280, 720)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "nhom1_giao_lo_001.jpg",
+        "last_frame": "nhom1_giao_lo_020.jpg",
+        "scene": "giao lộ có đèn, có vạch qua đường",
+        "conditions": "ban đêm"
+      },
+      {
+        "clip_id": "c02",
+        "count": 20,
+        "dimensions": {
+          "(1280, 720)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "nhom1_duong_hep_001.jpg",
+        "last_frame": "nhom1_duong_hep_020.jpg",
+        "scene": "đường hẹp, vạch giữa màu vàng bị mờ",
+        "conditions": "ban ngày, trời nhiều mây"
+      },
+      {
+        "clip_id": "c03",
+        "count": 20,
+        "dimensions": {
+          "(1280, 720)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "teamA_c03_001.jpg",
+        "last_frame": "teamA_c03_020.jpg",
+        "scene": "đường đô thị có vạch làn và biển báo",
+        "conditions": "ban ngày, trời nắng"
+      },
+      {
+        "clip_id": "c04",
+        "count": 20,
+        "dimensions": {
+          "(1280, 720)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "teamA_c04_001.jpg",
+        "last_frame": "teamA_c04_020.jpg",
+        "scene": "giao lộ có đèn và vạch qua đường",
+        "conditions": "ban ngày, trời nắng"
+      },
+      {
+        "clip_id": "c05",
+        "count": 20,
+        "dimensions": {
+          "(1280, 716)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "c05_001.jpg",
+        "last_frame": "c05_020.jpg",
+        "scene": "đường có vạch rõ, nhiều biển báo, phía trước có giao lộ có đèn",
+        "conditions": "ban ngày, trời có mây"
+      },
+      {
+        "clip_id": "c06",
+        "count": 20,
+        "dimensions": {
+          "(1280, 716)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "c06_001.jpg",
+        "last_frame": "c06_020.jpg",
+        "scene": "giao lộ có đèn, vạch làn bị xe che một phần",
+        "conditions": "ban ngày, trời nắng"
+      },
+      {
+        "clip_id": "c07",
+        "count": 20,
+        "dimensions": {
+          "(1280, 720)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "frame_001.jpg",
+        "last_frame": "frame_020.jpg",
+        "scene": "giao lộ có đèn, đường có vạch rõ",
+        "conditions": "ban ngày, trời có mây"
+      },
+      {
+        "clip_id": "c08",
+        "count": 20,
+        "dimensions": {
+          "(1280, 720)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "frame_001.jpg",
+        "last_frame": "frame_020.jpg",
+        "scene": "đường đô thị đông xe máy, khó quan sát vạch làn",
+        "conditions": "chiều muộn, chạng vạng"
+      },
+      {
+        "clip_id": "c09",
+        "count": 20,
+        "dimensions": {
+          "(1280, 720)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "teamA_c09_001.jpg",
+        "last_frame": "teamA_c09_020.jpg",
+        "scene": "đường đô thị có vạch làn, phía trước có đèn giao thông",
+        "conditions": "ban đêm"
+      },
+      {
+        "clip_id": "c10",
+        "count": 20,
+        "dimensions": {
+          "(1280, 716)": 20
+        },
+        "unique_files": 20,
+        "unique_decoded_images": 20,
+        "sequence_001_to_020": true,
+        "first_frame": "c10_001.jpg",
+        "last_frame": "c10_020.jpg",
+        "scene": "giao lộ có đèn, nhiều phương tiện che mặt đường",
+        "conditions": "ban ngày, trời nắng và có mây"
+      }
+    ]
+  }
 }
