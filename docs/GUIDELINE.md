@@ -31,11 +31,11 @@ Cờ `occluded` được xử lý theo khả năng dựng sẵn của CVAT khi c
 
 ### 3. Annotation Rules
 
-- **Lane:** Vạch kẻ làn là vạch phân cách các tuyến đường (vd: xe máy / ô tô / ngược chiều), **không phải** vạch kẻ sát làn vỉa hè (road_curb).  Vẽ đường theo tâm vạch thực tế, không tự tạo vạch khi mặt đường không có vạch. Nếu đường hẹp / một chiều / chỉ có một vùng đường đi (drivable) và một đường lane duy nhất thì gắn thuộc tính 'middle', các tình huống khác annotator có thể gắn thuộc tính 'other', ghi lại log và raise cho guideline owner. **Chú ý**: **Mũi tên** trên nhãn lane chỉ về đúng hướng xe đang di chuyển.
-- **Drivable:** Xác định vùng đường xe có thể chạy được; không mở rộng tùy ý sang vỉa hè hoặc khu vực ngoài đường.
-- **Traffic light:** Bounding box ôm sát hộp đèn. Gán màu theo trạng thái quan sát được. **Chú ý** nếu đèn giao thông có timer thì gắn box riêng so với đèn báo chính.
+- **Lane:** Vạch kẻ làn là vạch phân cách các tuyến đường (vd: xe máy / ô tô / ngược chiều), **không phải** vạch kẻ sát làn vỉa hè (road_curb). Vẽ đường theo tâm vạch thực tế quan sát được, **không** tự tạo vạch khi mặt đường không có vạch. Nếu đường hẹp / một chiều / chỉ có một vùng đường đi (drivable) và một đường lane duy nhất thì gắn thuộc tính 'middle', các tình huống khác annotator có thể gắn thuộc tính 'other', ghi lại log và raise cho guideline owner. **Chú ý**: **Mũi tên** trên nhãn lane chỉ về đúng hướng xe đang di chuyển.
+- **Drivable:** Xác định vùng đường xe có thể chạy được; không mở rộng tùy ý sang vỉa hè hoặc khu vực ngoài đường. Gán vùng direct theo phần xe có thể đi hợp lệ từ vị trí camera; không tách chỉ vì có vạch nếu hai phần cùng loại và có thể đi liền. 
+- **Traffic light:** Bounding box ôm sát hộp đèn. Gán màu theo trạng thái quan sát được, chỉ tách thành hai hộp khi thấy hai cụm vật lý riêng; khoanh theo vỏ xác định được; không tính quầng sáng **Chú ý** nếu đèn giao thông có timer thì gắn box riêng so với đèn báo chính.
 - **Traffic sign:** Bounding box ôm sát phần mặt biển báo. Phân loại theo nhóm biển quy định. Chỉ gắn biển báo giao thông, **Không** gắn biển tên phố.
-- **Crosswalk:** Gán vùng vạch qua đường có thể xác định được, không tự suy diễn hình dạng khi thiếu bằng chứng.
+- **Crosswalk:** Gán vùng vạch qua đường có thể xác định được, không tự suy diễn hình dạng khi thiếu bằng chứng. Trong trường hợp vạch crosswalk bị che bởi phương tiện, gắn nhãn giữ nguyên một khối hình học, sử dụng phương pháp nội suy và gắn cờ occluded (**không** tách nhãn thành hai hay nhiều vật thể)
 - **Vật thể nhỏ:** Không gắn những vật thể nhỏ (chiều cao < 15px).
 
 
