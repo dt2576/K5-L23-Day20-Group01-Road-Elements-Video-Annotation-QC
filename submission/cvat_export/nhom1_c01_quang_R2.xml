@@ -1,0 +1,820 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>nhom1_c01_quang_R2</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <start>0</start>
+          <stop>19</stop>
+        </segment>
+      </segments>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>position</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>L1</default_value>
+              <values>L1
+R1
+L2
+R2
+middle
+other</values>
+            </attribute>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+other</values>
+            </attribute>
+            <attribute>
+              <name>kind</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>single</default_value>
+              <values>single
+double</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#2ca02c</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>area_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>direct</default_value>
+              <values>direct
+alternative</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d62728</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+off
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>vehicle</default_value>
+              <values>vehicle
+pedestrian
+beacon
+timer</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#1f77b4</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibitory</default_value>
+              <values>prohibitory
+mandatory
+warning
+information
+supplementary
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#e377c2</color>
+          <type>polygon</type>
+          <attributes></attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-05 13:29:39.256159+00:00</dumped>
+  </meta>
+  <track id="0" label="lane" source="file">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="0.00,624.43;220.55,563.72;297.12,543.32;392.60,518.07;442.31,504.30" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="1" outside="0" occluded="0" points="0.00,624.43;220.55,563.72;297.12,543.32;392.60,518.07;435.20,505.70" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="0.00,624.43;220.55,563.72;297.12,543.32;392.60,518.07;425.80,508.50" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="0" points="0.00,624.43;220.55,563.72;297.12,543.32;392.40,517.90;413.10,511.30" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="0.00,624.43;220.60,564.80;297.30,543.70;391.90,517.80;402.50,514.50" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="1" outside="0" occluded="0" points="0.00,624.43;220.60,564.80;297.30,543.70;377.30,521.90;385.30,519.40" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="0" outside="0" occluded="0" points="0.00,625.87;208.78,568.70;285.55,547.43;352.32,529.10;357.48,527.52;363.48,525.65" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="0" outside="0" occluded="0" points="0.00,627.32;196.95,572.60;273.80,551.15;327.35,536.30;337.65,533.15;341.65,531.90" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="0" outside="0" occluded="0" points="0.00,628.76;185.12,576.50;262.05,554.88;302.38,543.50;317.82,538.77;319.82,538.15" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="1" outside="0" occluded="0" points="0.00,630.20;173.30,580.40;250.30,558.60;277.40,550.70;298.00,544.40" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="0.00,630.20;173.30,580.40;219.80,567.60;237.50,562.70;252.80,558.40" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="0" outside="0" occluded="0" points="0.00,632.80;119.75,597.40;134.80,592.15;165.90,583.40;174.75,580.95;189.65,576.25" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="1" outside="0" occluded="0" points="0.00,635.40;66.20,614.40;96.30,603.90;112.00,599.20;126.50,594.10" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="1" outside="1" occluded="0" points="0.00,635.40;66.20,614.40;96.30,603.90;112.00,599.20;126.50,594.10" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+    </polyline>
+  </track>
+  <track id="1" label="drivable" source="file">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="0.11,630.70;56.74,614.60;160.06,584.90;249.34,560.58;362.76,529.21;399.90,518.61;441.30,507.30;463.20,508.20;462.97,524.88;462.86,539.87;463.39,544.78;474.66,546.23;578.76,548.31;611.35,545.84;613.96,509.89;695.24,512.19;698.96,519.55;710.06,527.65;722.25,530.13;728.16,526.74;731.24,515.88;772.08,517.33;787.10,518.20;797.62,529.21;802.59,547.61;812.03,558.05;844.50,572.74;859.83,572.21;867.24,555.53;873.32,551.33;896.14,559.05;1002.29,603.72;1280.00,717.72;1280.00,720.00;0.00,720.00;0.00,631.61" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="1" keyframe="1" outside="0" occluded="0" points="0.11,630.70;56.74,614.60;160.06,584.90;249.34,560.58;362.76,529.21;399.90,518.61;436.00,508.80;462.10,509.70;462.97,524.88;462.86,539.87;463.39,544.78;474.66,546.23;578.76,548.31;611.35,545.84;612.20,511.00;695.10,513.90;698.96,519.55;708.90,526.50;717.50,526.30;722.50,521.60;723.40,517.00;772.00,520.00;787.10,521.20;790.00,535.80;796.80,552.30;812.03,558.05;843.10,568.80;850.50,564.00;853.80,551.80;861.70,546.50;896.14,559.05;1002.29,603.72;1280.00,717.72;1280.00,720.00;0.00,720.00;0.00,631.61" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="2" keyframe="1" outside="0" occluded="0" points="0.11,630.70;56.74,614.60;160.06,584.90;249.34,560.58;362.76,529.21;399.90,518.61;425.00,511.10;459.70,511.90;459.50,524.40;460.40,539.20;466.70,540.20;485.70,541.20;578.80,542.70;606.00,540.40;606.90,512.40;695.10,516.70;698.30,520.20;706.50,525.50;711.50,524.80;716.10,519.30;720.00,518.70;771.80,521.70;780.50,522.10;783.10,531.00;798.70,551.60;812.00,559.60;834.90,562.30;839.60,558.10;841.10,545.60;849.40,539.50;896.14,559.05;1002.60,601.20;1280.00,714.50;1280.00,720.00;0.00,720.00;0.00,631.61" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="3" keyframe="1" outside="0" occluded="0" points="0.11,630.70;56.74,614.60;160.06,584.90;249.34,560.58;362.76,529.21;399.90,518.61;411.90,514.10;454.50,515.10;456.00,524.40;458.40,536.80;467.00,538.50;486.10,538.70;578.90,540.40;600.80,537.20;601.80,516.40;695.10,519.60;697.30,522.40;703.90,526.00;707.50,525.60;708.40,520.80;720.20,521.50;770.60,524.10;774.30,524.80;777.50,534.30;789.70,547.50;812.00,558.80;825.50,558.80;830.60,553.50;831.50,542.10;842.30,535.70;896.50,558.30;1004.80,600.30;1280.00,714.10;1280.00,720.00;0.00,720.00;0.00,631.61" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="4" keyframe="1" outside="0" occluded="0" points="0.11,630.70;56.74,614.60;160.06,584.90;249.34,560.58;362.76,529.21;398.20,517.90;404.80,516.70;454.40,517.70;454.60,525.20;458.60,535.20;467.00,538.50;486.10,538.70;578.90,540.40;600.80,537.20;600.40,519.50;689.60,522.80;696.60,523.00;702.30,523.50;706.50,524.40;711.20,524.70;735.00,526.60;763.70,528.10;774.10,529.00;778.20,537.80;789.70,547.50;811.20,557.60;820.40,554.80;824.30,547.90;824.60,539.60;839.70,532.90;897.70,557.10;1005.50,599.10;1280.00,710.70;1280.00,720.00;0.00,720.00;0.00,631.61" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="0.11,630.70;56.74,614.60;160.06,584.90;249.34,560.58;362.76,529.21;398.20,517.90;438.60,505.30;453.30,501.70;454.60,525.20;458.60,535.20;467.00,538.50;486.10,538.70;578.90,540.40;595.70,536.60;601.20,497.10;668.10,497.90;694.10,517.50;700.60,518.50;704.20,516.80;712.40,505.30;756.30,505.50;765.90,523.20;767.50,530.10;774.80,539.70;788.80,548.70;808.20,554.90;815.90,552.10;818.70,545.10;817.40,536.80;852.40,537.50;897.70,557.10;1005.50,599.10;1280.00,710.70;1280.00,720.00;0.00,720.00;0.00,631.61" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="0.08,632.15;59.55,615.08;162.17,585.25;249.96,560.66;362.76,529.21;398.20,517.90;436.68,505.55;451.43,501.90;454.18,526.23;461.23,534.43;467.52,536.90;489.93,537.15;579.69,537.77;593.45,534.27;598.43,495.95;668.12,496.82;694.10,517.50;695.73,517.75;701.50,518.08;704.20,516.80;711.65,504.75;754.27,508.34;766.30,524.93;767.50,530.10;774.80,539.70;788.92,546.70;806.70,546.92;813.25,541.20;817.03,535.95;817.45,529.65;853.55,534.95;899.10,555.85;1007.00,598.48;1280.00,708.45;1280.00,715.42;1280.00,720.00;0.00,720.00;0.00,635.71;0.00,632.83" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="0.06,633.60;62.37,615.55;164.28,585.60;250.57,560.74;362.76,529.21;398.20,517.90;434.75,505.80;449.55,502.10;451.50,525.95;456.00,528.55;463.85,533.65;468.05,535.30;493.75,535.60;578.15,536.45;582.80,533.85;591.20,531.95;595.65,494.80;668.15,495.75;694.10,517.50;697.35,518.00;702.40,517.65;704.20,516.80;710.90,504.20;749.25,505.60;755.25,516.75;766.70,526.65;767.50,530.10;774.80,539.70;789.05,544.70;805.20,538.95;810.60,530.30;815.35,526.80;817.50,522.50;854.70,532.40;900.50,554.60;1008.50,597.85;1280.00,706.20;1280.00,710.85;1280.00,720.00;0.00,720.00;0.00,639.81;0.00,634.06" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="8" keyframe="0" outside="0" occluded="0" points="0.03,635.05;65.19,616.02;166.39,585.95;251.19,560.82;362.76,529.21;398.20,517.90;432.82,506.05;447.68,502.30;449.95,526.33;456.70,530.23;466.48,532.88;468.58,533.70;497.57,534.05;577.77,534.48;584.75,530.57;588.95,529.62;592.88,493.65;668.18,494.68;694.10,517.50;698.98,518.25;703.75,517.01;710.15,503.65;745.73,505.65;754.73,522.38;767.10,528.38;767.50,530.10;774.80,539.70;789.17,542.70;803.70,530.98;807.95,519.40;813.67,517.65;817.55,515.35;855.85,529.85;901.90,553.35;1010.00,597.23;1280.00,703.95;1280.00,706.28;1280.00,720.00;0.00,720.00;0.00,643.90;0.00,635.28" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="9" keyframe="1" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;445.80,502.50;448.40,526.70;457.40,531.90;469.10,532.10;501.40,532.50;577.40,532.50;586.70,527.30;590.10,492.50;668.20,493.60;694.10,517.50;700.60,518.50;704.20,516.80;709.40,503.10;742.20,505.70;754.20,528.00;767.50,530.10;774.80,539.70;789.30,540.70;802.20,523.00;805.30,508.50;812.00,508.50;817.60,508.20;857.00,527.30;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="10" keyframe="0" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;445.06,502.69;448.40,526.70;456.50,531.38;468.51,532.09;501.40,532.50;577.40,532.50;585.37,528.04;586.70,527.30;590.63,493.58;667.53,494.85;693.84,516.60;701.02,517.44;704.72,515.43;709.40,503.10;742.20,505.70;744.47,506.08;754.89,526.29;770.39,529.87;776.71,538.57;791.56,539.23;804.29,522.66;810.76,510.38;816.50,510.38;821.54,510.11;861.63,529.78;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,704.31;1280.00,705.36;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;442.82,503.26;445.80,502.50;448.40,526.70;455.60,530.86;466.76,532.06;469.10,532.10;501.40,532.50;577.40,532.50;584.04,528.78;586.70,527.30;591.16,494.66;666.86,496.10;692.38,515.56;694.78,515.82;701.44,516.38;705.24,514.06;709.40,503.10;742.20,505.70;745.30,506.24;746.74,506.46;754.36,523.40;756.80,525.76;773.28,529.64;778.63,537.44;793.30,538.73;794.36,536.78;804.88,522.72;807.86,521.94;816.22,512.26;821.00,512.26;825.48,512.02;866.26,532.26;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,705.36;1280.00,709.02;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="12" keyframe="0" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;441.33,503.64;445.80,502.50;448.40,526.70;454.70,530.34;465.59,532.04;469.10,532.10;501.40,532.50;577.40,532.50;582.72,529.53;583.91,528.86;586.70,527.30;591.69,495.74;666.19,497.35;691.52,514.59;695.12,514.98;701.86,515.32;705.76,512.69;709.40,503.10;742.20,505.70;746.85,506.51;749.01,506.84;754.44,521.10;758.10,524.64;776.17,529.41;780.54,536.32;795.30,537.74;796.88,534.83;806.23,522.57;810.68,521.42;821.67,514.14;825.50,514.14;829.42,513.93;870.89,534.74;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,707.19;1280.00,709.54;1280.00,712.68;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="13" keyframe="0" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;439.84,504.02;445.80,502.50;448.40,526.70;453.80,529.82;464.42,532.02;469.10,532.10;501.40,532.50;577.40,532.50;581.39,530.27;582.98,529.38;586.70,527.30;592.22,496.82;665.52,498.60;690.66,513.62;695.46,514.14;702.28,514.26;706.28,511.32;709.40,503.10;742.20,505.70;748.40,506.78;751.28,507.22;754.52,518.80;759.40,523.52;779.06,529.18;782.46,535.19;797.30,536.76;799.41,532.87;807.57,522.43;813.51,520.89;827.13,516.02;830.00,516.02;833.36,515.84;875.52,537.22;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,709.02;1280.00,712.16;1280.00,716.34;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="14" keyframe="1" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;438.35,504.40;445.80,502.50;448.40,526.70;452.90,529.30;463.25,532.00;469.10,532.10;501.40,532.50;577.40,532.50;580.06,531.01;582.05,529.90;586.70,527.30;592.75,497.90;664.85,499.85;689.80,512.65;695.80,513.30;702.70,513.20;706.80,509.95;709.40,503.10;742.20,505.70;749.95,507.05;753.55,507.60;754.60,516.50;760.70,522.40;781.95,528.95;784.37,534.06;799.30,535.77;801.94,530.91;808.91,522.29;816.34,520.36;832.59,517.90;834.50,517.90;837.30,517.75;880.15,539.70;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,710.85;1280.00,714.77;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="15" keyframe="0" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;436.86,504.78;445.80,502.50;448.40,526.70;452.00,528.78;462.08,531.98;469.10,532.10;501.40,532.50;577.40,532.50;578.73,531.75;581.12,530.42;586.70,527.30;593.28,498.98;664.18,501.10;688.94,511.68;696.14,512.46;703.12,512.14;707.32,508.58;709.40,503.10;742.20,505.70;751.50,507.32;755.82,507.98;760.25,514.87;765.47,518.51;784.84,528.72;786.29,532.93;801.30,534.78;804.47,528.95;810.25,522.14;819.17,519.83;838.05,519.78;839.00,519.78;841.24,519.66;884.78,542.18;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,712.68;1280.00,717.38;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="16" keyframe="1" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;435.37,505.16;445.80,502.50;448.40,526.70;451.10,528.26;460.91,531.96;469.10,532.10;501.40,532.50;577.40,532.50;580.19,530.94;586.70,527.30;593.81,500.06;663.51,502.35;688.08,510.71;696.48,511.62;703.54,511.08;707.84,507.21;709.40,503.10;742.20,505.70;753.05,507.59;758.09,508.36;765.89,513.23;770.23,514.63;787.73,528.49;788.20,531.80;803.30,533.80;807.00,527.00;811.60,522.00;822.00,519.30;843.50,521.66;845.18,521.57;889.41,544.66;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,714.51;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="17" keyframe="0" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;433.88,505.54;445.80,502.50;448.40,526.70;450.20,527.74;459.74,531.94;469.10,532.10;501.40,532.50;577.40,532.50;579.26,531.46;586.70,527.30;594.34,501.14;662.84,503.60;687.22,509.74;696.82,510.78;703.96,510.02;708.36,505.84;709.40,503.10;742.20,505.70;754.60,507.86;760.36,508.74;767.56,511.12;772.52,512.72;790.62,528.26;790.93,530.47;805.57,534.90;808.03,530.37;814.30,527.13;824.40,523.40;848.00,523.54;849.12,523.48;894.04,547.14;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,716.34;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="18" keyframe="0" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;432.39,505.92;445.80,502.50;448.40,526.70;449.30,527.22;458.57,531.92;469.10,532.10;501.40,532.50;577.40,532.50;578.33,531.98;586.70,527.30;594.87,502.22;662.17,504.85;686.36,508.77;697.16,509.94;704.38,508.96;708.88,504.47;709.40,503.10;742.20,505.70;756.15,508.13;762.63,509.12;769.23,509.01;774.81,510.81;793.51,528.03;793.67,529.13;807.83,536.00;809.07,533.73;817.00,532.27;826.80,527.50;852.50,525.42;853.06,525.39;898.67,549.62;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,718.17;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="0.00,636.50;68.00,616.50;168.50,586.30;251.80,560.90;362.76,529.21;398.20,517.90;430.90,506.30;445.80,502.50;448.40,526.70;457.40,531.90;469.10,532.10;501.40,532.50;577.40,532.50;586.70,527.30;595.40,503.30;661.50,506.10;685.50,507.80;697.50,509.10;704.80,507.90;709.40,503.10;742.20,505.70;757.70,508.40;764.90,509.50;770.90,506.90;777.10,508.90;796.40,527.80;810.10,537.10;819.70,537.40;829.20,531.60;857.00,527.30;903.30,552.10;1011.50,596.60;1280.00,701.70;1280.00,720.00;0.00,720.00;0.00,648.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </track>
+  <track id="2" label="traffic_sign" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="866.74" ytl="368.55" xbr="898.14" ybr="404.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="879.12" ytl="363.83" xbr="911.38" ybr="400.30" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="891.50" ytl="359.10" xbr="924.63" ybr="396.60" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="905.40" ytl="354.00" xbr="941.90" ybr="392.90" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="924.95" ytl="347.35" xbr="963.15" ybr="389.20" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="944.50" ytl="340.70" xbr="984.40" ybr="385.50" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="969.30" ytl="334.01" xbr="1010.79" ybr="378.81" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="1002.93" ytl="322.15" xbr="1046.56" ybr="373.31" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="1036.57" ytl="310.30" xbr="1082.33" ybr="367.80" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="1084.00" ytl="297.10" xbr="1131.90" ybr="356.60" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="1153.80" ytl="274.55" xbr="1205.95" ybr="344.60" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="1223.60" ytl="252.00" xbr="1280.00" ybr="332.60" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="1" occluded="0" xtl="1224.18" ytl="252.00" xbr="1280.00" ybr="332.60" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+  </track>
+  <track id="3" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="660.10" ytl="363.50" xbr="668.40" ybr="382.98" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="659.43" ytl="361.30" xbr="669.65" ybr="381.38" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="659.78" ytl="358.70" xbr="670.00" ybr="379.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="660.65" ytl="357.13" xbr="670.87" ybr="377.53" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="661.51" ytl="355.57" xbr="671.73" ybr="375.97" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="662.38" ytl="354.00" xbr="672.60" ybr="374.40" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="662.98" ytl="352.40" xbr="673.20" ybr="372.80" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="664.67" ytl="350.71" xbr="674.89" ybr="371.11" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="666.37" ytl="349.01" xbr="676.59" ybr="369.41" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="668.06" ytl="347.32" xbr="678.28" ybr="367.72" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="669.68" ytl="344.92" xbr="679.90" ybr="365.32" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="671.31" ytl="342.52" xbr="681.53" ybr="362.92" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="675.73" ytl="339.98" xbr="685.95" ybr="360.38" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="677.90" ytl="336.26" xbr="688.12" ybr="356.66" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="680.99" ytl="333.64" xbr="691.21" ybr="354.04" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="684.04" ytl="331.49" xbr="694.26" ybr="351.89" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="687.04" ytl="328.48" xbr="697.27" ybr="348.88" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="690.92" ytl="325.23" xbr="701.14" ybr="345.63" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="695.32" ytl="322.43" xbr="705.54" ybr="342.83" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="699.72" ytl="319.63" xbr="709.94" ybr="340.03" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </track>
+  <track id="4" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="648.90" ytl="369.90" xbr="657.26" ybr="387.62" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="648.84" ytl="367.95" xbr="657.66" ybr="386.36" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="648.77" ytl="366.01" xbr="658.06" ybr="385.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="649.44" ytl="364.24" xbr="658.73" ybr="383.33" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="650.10" ytl="362.48" xbr="659.39" ybr="381.57" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="650.77" ytl="360.71" xbr="660.06" ybr="379.80" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="651.77" ytl="359.30" xbr="661.06" ybr="378.40" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="652.86" ytl="357.55" xbr="662.15" ybr="376.65" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="653.94" ytl="355.80" xbr="663.24" ybr="374.89" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="655.03" ytl="354.05" xbr="664.33" ybr="373.14" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="656.89" ytl="351.73" xbr="666.18" ybr="370.82" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="658.75" ytl="349.40" xbr="668.04" ybr="368.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="660.22" ytl="347.12" xbr="669.52" ybr="366.22" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="662.39" ytl="344.49" xbr="671.68" ybr="363.59" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="664.47" ytl="342.06" xbr="673.77" ybr="361.16" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="667.34" ytl="339.19" xbr="676.63" ybr="358.29" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="670.12" ytl="337.23" xbr="679.41" ybr="356.32" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="672.91" ytl="333.35" xbr="682.20" ybr="352.45" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="676.81" ytl="331.00" xbr="686.10" ybr="350.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="680.71" ytl="328.65" xbr="690.00" ybr="347.75" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </track>
+  <track id="5" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="819.10" ytl="348.99" xbr="837.04" ybr="391.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="827.30" ytl="344.10" xbr="844.77" ybr="388.03" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="836.80" ytl="339.75" xbr="852.50" ybr="384.60" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="846.97" ytl="333.74" xbr="863.87" ybr="380.60" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="858.63" ytl="327.72" xbr="876.74" ybr="376.60" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="870.30" ytl="321.70" xbr="889.60" ybr="372.59" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="885.30" ytl="311.60" xbr="905.68" ybr="368.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="905.28" ytl="300.36" xbr="927.25" ybr="361.38" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="925.26" ytl="289.11" xbr="948.82" ybr="354.56" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="951.00" ytl="275.70" xbr="976.90" ybr="347.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="985.24" ytl="256.44" xbr="1013.57" ybr="336.56" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="1023.80" ytl="236.70" xbr="1054.55" ybr="325.14" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="1069.40" ytl="213.90" xbr="1112.60" ybr="311.38" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="1126.60" ytl="176.00" xbr="1184.70" ybr="293.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="1204.88" ytl="134.56" xbr="1278.50" ybr="272.80" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="1" occluded="0" xtl="1204.88" ytl="134.56" xbr="1278.50" ybr="272.80" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </track>
+  <track id="6" label="traffic_sign" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="928.65" ytl="400.20" xbr="937.85" ybr="417.10" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="937.63" ytl="398.07" xbr="947.64" ybr="416.43" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="946.62" ytl="395.93" xbr="957.43" ybr="415.77" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="955.60" ytl="393.80" xbr="967.22" ybr="415.10" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="968.75" ytl="391.44" xbr="980.28" ybr="412.99" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="981.90" ytl="389.08" xbr="993.34" ybr="410.87" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="997.50" ytl="387.17" xbr="1009.70" ybr="409.20" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="1015.40" ytl="382.62" xbr="1029.50" ybr="407.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="1033.30" ytl="378.06" xbr="1049.30" ybr="404.80" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="1054.30" ytl="373.50" xbr="1074.80" ybr="402.60" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="1081.05" ytl="368.20" xbr="1103.15" ybr="400.25" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="1107.80" ytl="362.90" xbr="1131.50" ybr="397.90" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="1144.60" ytl="357.35" xbr="1169.53" ybr="392.35" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="1182.50" ytl="352.40" xbr="1213.10" ybr="389.90" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="1231.08" ytl="343.52" xbr="1264.20" ybr="384.30" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="1" occluded="0" xtl="1231.08" ytl="343.52" xbr="1264.20" ybr="384.30" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+  </track>
+  <track id="7" label="crosswalk" source="file">
+    <polygon frame="6" keyframe="1" outside="0" occluded="1" points="307.46,496.97;345.00,490.10;673.80,491.20;763.20,494.90;767.80,499.70;765.10,505.20;757.90,506.30;347.72,502.07" z_order="0"></polygon>
+    <polygon frame="7" keyframe="1" outside="0" occluded="1" points="296.70,501.80;345.00,490.10;673.60,492.90;763.20,494.90;766.70,499.70;765.10,505.20;759.00,508.90;697.00,508.40" z_order="0"></polygon>
+    <polygon frame="8" keyframe="1" outside="0" occluded="1" points="296.70,501.80;345.00,490.10;705.40,493.70;732.50,495.00;744.10,495.70;749.00,498.50;750.80,504.00;751.70,507.90;752.60,512.70" z_order="0"></polygon>
+    <polygon frame="9" keyframe="1" outside="0" occluded="1" points="296.70,501.80;345.00,490.10;703.50,496.60;749.00,498.50;784.60,500.40;816.40,519.70;401.20,508.50" z_order="0"></polygon>
+    <polygon frame="10" keyframe="1" outside="0" occluded="1" points="279.70,506.00;338.00,492.50;423.20,492.90;452.90,493.20;646.00,497.50;703.60,499.70;798.20,506.50;832.00,525.10;396.60,512.90;334.90,509.60" z_order="0"></polygon>
+    <polygon frame="11" keyframe="1" outside="0" occluded="1" points="270.50,509.00;279.70,506.00;338.00,492.50;455.10,495.10;702.50,503.40;766.20,507.00;810.00,510.00;857.40,532.70;386.30,519.30" z_order="0"></polygon>
+    <polygon frame="12" keyframe="1" outside="0" occluded="1" points="0.00,534.30;0.00,519.10;403.20,502.15;452.20,501.50;697.85,507.25;824.50,514.20;879.80,540.50;602.60,528.70;267.80,527.20" z_order="0"></polygon>
+    <polygon frame="13" keyframe="1" outside="0" occluded="1" points="351.20,533.90;0.00,540.00;0.00,519.40;388.90,508.40;449.30,507.90;693.20,511.10;726.30,512.40;784.00,515.10;844.70,518.70;910.90,550.20" z_order="0"></polygon>
+    <polygon frame="14" keyframe="1" outside="0" occluded="1" points="458.70,546.10;0.00,544.80;0.00,524.30;366.25,516.40;440.40,516.65;519.05,517.55;703.40,520.25;731.65,520.70;800.10,523.70;815.80,524.40;870.50,526.90;953.50,565.85" z_order="0"></polygon>
+    <polygon frame="15" keyframe="1" outside="0" occluded="1" points="0.00,557.10;0.00,529.70;343.60,524.40;515.80,525.10;642.60,527.00;737.00,529.00;896.30,535.10;996.10,581.50;346.10,560.70" z_order="0"></polygon>
+    <polygon frame="16" keyframe="1" outside="0" occluded="1" points="0.00,575.10;0.00,549.10;31.00,538.10;260.70,533.30;507.80,535.70;636.65,537.20;717.80,538.80;791.50,541.45;829.80,543.00;935.70,547.60;1060.90,599.50;402.80,579.30" z_order="0"></polygon>
+    <polygon frame="17" keyframe="1" outside="0" occluded="1" points="0.00,604.80;0.00,552.30;175.20,545.90;630.70,547.40;698.60,548.60;795.10,551.60;843.40,553.70;975.10,560.10;1151.80,631.60;383.00,608.10" z_order="0"></polygon>
+    <polygon frame="18" keyframe="1" outside="0" occluded="1" points="0.00,578.05;49.50,564.40;138.50,559.90;709.60,566.20;753.90,566.70;1025.40,577.80;1117.90,612.00;1280.00,675.20;29.70,641.00;0.00,637.15" z_order="0"></polygon>
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="0.00,600.40;43.00,587.50;99.20,577.60;719.80,583.40;923.30,592.30;1047.90,597.90;1215.80,606.50;1280.00,632.50;1280.00,720.00;764.20,720.00;322.70,718.50;34.70,712.00;0.00,670.30" z_order="0"></polygon>
+  </track>
+  <track id="8" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="817.60" ytl="323.00" xbr="834.81" ybr="341.01" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="826.90" ytl="317.27" xbr="844.05" ybr="335.01" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="836.20" ytl="311.53" xbr="853.29" ybr="329.01" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="845.50" ytl="305.80" xbr="862.53" ybr="323.01" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="857.88" ytl="298.73" xbr="875.10" ybr="316.75" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="871.86" ytl="289.95" xbr="890.70" ybr="308.68" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="885.83" ytl="281.17" xbr="906.31" ybr="300.61" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="902.69" ytl="270.95" xbr="924.80" ybr="291.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="923.10" ytl="255.80" xbr="947.77" ybr="278.29" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="947.23" ytl="240.66" xbr="974.46" ybr="265.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="977.31" ytl="221.05" xbr="1007.10" ybr="248.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="1014.40" ytl="197.00" xbr="1045.93" ybr="227.17" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="1063.10" ytl="169.80" xbr="1098.20" ybr="204.70" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="1120.97" ytl="131.57" xbr="1162.17" ybr="170.67" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="1201.60" ytl="83.90" xbr="1248.90" ybr="127.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="1" occluded="0" xtl="1201.60" ytl="83.90" xbr="1248.90" ybr="127.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+  </track>
+  <track id="9" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="814.03" ytl="399.16" xbr="824.45" ybr="414.26" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="821.44" ytl="397.27" xbr="832.03" ybr="412.36" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="830.21" ytl="394.56" xbr="840.98" ybr="409.66" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="840.20" ytl="392.12" xbr="851.14" ybr="407.23" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="850.19" ytl="389.69" xbr="861.30" ybr="404.79" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="862.33" ytl="386.80" xbr="874.71" ybr="402.26" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="876.35" ytl="382.30" xbr="890.00" ybr="398.13" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="889.43" ytl="378.60" xbr="907.00" ybr="394.80" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="910.82" ytl="372.06" xbr="930.80" ybr="390.74" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="932.21" ytl="365.53" xbr="954.59" ybr="386.68" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="961.41" ytl="359.17" xbr="986.20" ybr="382.80" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="995.50" ytl="348.04" xbr="1023.90" ybr="372.81" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="1040.21" ytl="337.39" xbr="1071.20" ybr="363.30" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="1087.50" ytl="321.00" xbr="1132.40" ybr="354.40" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="1161.13" ytl="305.24" xbr="1208.40" ybr="339.10" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="1251.50" ytl="282.22" xbr="1280.00" ybr="316.07" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="1" occluded="0" xtl="1251.50" ytl="282.22" xbr="1280.00" ybr="316.07" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="type">pedestrian</attribute>
+    </box>
+  </track>
+  <track id="10" label="traffic_light" source="file">
+    <box frame="5" keyframe="1" outside="0" occluded="1" xtl="964.26" ytl="395.81" xbr="977.46" ybr="420.61" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="973.62" ytl="394.74" xbr="986.82" ybr="419.54" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="982.99" ytl="393.67" xbr="996.19" ybr="418.47" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="993.20" ytl="390.50" xbr="1006.89" ybr="417.60" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="1004.40" ytl="388.70" xbr="1019.20" ybr="415.99" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="1018.85" ytl="387.27" xbr="1033.65" ybr="414.57" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="1" xtl="1034.91" ytl="383.53" xbr="1047.04" ybr="410.82" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="1" xtl="1046.82" ytl="385.58" xbr="1058.96" ybr="412.88" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="1061.80" ytl="379.20" xbr="1078.75" ybr="410.40" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="1079.84" ytl="376.09" xbr="1099.00" ybr="407.29" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="1100.60" ytl="374.60" xbr="1119.97" ybr="408.12" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="1120.51" ytl="371.28" xbr="1140.90" ybr="406.50" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="1143.11" ytl="367.55" xbr="1167.20" ybr="405.50" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="18" keyframe="1" outside="0" occluded="0" xtl="1167.99" ytl="365.89" xbr="1193.30" ybr="406.30" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="1198.70" ytl="360.13" xbr="1224.01" ybr="401.30" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="type">vehicle</attribute>
+    </box>
+  </track>
+</annotations>
