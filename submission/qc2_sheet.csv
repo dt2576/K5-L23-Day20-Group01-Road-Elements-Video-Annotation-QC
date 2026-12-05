@@ -1,0 +1,76 @@
+﻿label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note,status,annotator,image_number,xml_file,box_height_px,occluded
+c03-01,c03,0,0,lane,,,V1 §3–4,no,Thấy hai đầu của cùng vạch và đã đánh occluded. Không coi lỗi chỉ vì nối tại phần bị che.,no_issue_seen,Trại,001,Trai-c03.xml,,1
+c03-02,c03,3,3,traffic_sign,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,004,Trai-c03.xml,34.9,0
+c03-03,c03,6,5,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,007,Trai-c03.xml,,0
+c03-04,c03,8,1,lane,QC1-03,nặng,V1 §3 lane.position,no,middle không đúng cho cảnh nhiều làn; sửa vị trí theo camera và quy tắc v1.,confirmed_issue,Trại,009,Trai-c03.xml,,0
+c03-05,c03,11,6,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,012,Trai-c03.xml,,0
+c03-06,c03,14,3,traffic_sign,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,015,Trai-c03.xml,50.0,0
+c03-07,c03,17,7,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,018,Trai-c03.xml,,0
+c03-08,c03,19,2,lane,,,V1 §3–4,yes,Vệt sơn rất mờ ở đoạn sát xe; kiểm phóng to trước khi giữ toàn bộ đoạn.,review_pending,Trại,020,Trai-c03.xml,,0
+c04-01,c04,0,0,traffic_light,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,001,Trai-c04.xml,37.16,0
+c04-02,c04,3,3,crosswalk,,,V1 §3–4,no,"Nhận ra cùng crosswalk có vạch rõ, một polygon, đã đánh occluded.",no_issue_seen,Trại,004,Trai-c04.xml,,1
+c04-03,c04,6,9,traffic_sign,,chưa ánh xạ,V1 §3 vật thể nhỏ,no,"Biển cao 11,51 px; bỏ ở frame này.",confirmed_issue,Trại,007,Trai-c04.xml,11.51,0
+c04-04,c04,8,14,lane,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,009,Trai-c04.xml,,0
+c04-05,c04,11,15,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,012,Trai-c04.xml,,0
+c04-06,c04,14,5,traffic_sign,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,015,Trai-c04.xml,80.0,0
+c04-07,c04,17,16,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Trại,018,Trai-c04.xml,,0
+c04-08,c04,19,19,lane,,,V1 §3–4,yes,Đầu vạch ở vùng tối sát bánh xe; rà đoạn vẽ và vòng đời ở các frame cuối.,review_pending,Trại,020,Trai-c04.xml,,0
+c05-01,c05,0,11,traffic_light,,chưa ánh xạ,V1 §3 vật thể nhỏ,no,"Hộp đèn cao 9,72 px; bỏ ở frame này.",confirmed_issue,Quang,001,nhom1_c05_quang.xml,9.72,0
+c05-02,c05,3,10,traffic_sign,,chưa ánh xạ,V1 §3 vật thể nhỏ,no,"Hộp biển cao 13,96 px; bỏ ở frame này.",confirmed_issue,Quang,004,nhom1_c05_quang.xml,13.96,0
+c05-03,c05,6,17,lane,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Quang,007,nhom1_c05_quang.xml,,0
+c05-04,c05,8,11,traffic_light,,chưa ánh xạ,V1 §3 vật thể nhỏ,no,"Hộp đèn cao 9,63 px; bỏ ở frame này.",confirmed_issue,Quang,009,nhom1_c05_quang.xml,9.63,0
+c05-05,c05,11,19,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Quang,012,nhom1_c05_quang.xml,,0
+c05-06,c05,14,3,traffic_sign,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Quang,015,nhom1_c05_quang.xml,24.52,0
+c05-07,c05,17,13,traffic_sign,,chưa ánh xạ,V1 §3 vật thể nhỏ,no,"Hộp biển cao 11,70 px; bỏ ở frame này.",confirmed_issue,Quang,018,nhom1_c05_quang.xml,11.7,0
+c05-08,c05,19,16,crosswalk,,,V1 §3–4,yes,"Vệt ngang mờ, nhãn chỉ có tại f19. Xem f17–f19 xác định có phải vạch qua đường rồi mới giữ.",review_pending,Quang,020,nhom1_c05_quang.xml,,0
+c06-01,c06,0,0,traffic_light,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Quang,001,nhom1_c06_quang.xml,66.56,0
+c06-02,c06,3,13,crosswalk,,,V1 §3–4,yes,Polygon ở dải vạch bị xe che. So với ID 14 để chốt đây là hai lối hay hai phần của cùng một lối.,review_pending,Quang,004,nhom1_c06_quang.xml,,0
+c06-03,c06,6,8,traffic_sign,QC1-10,chính,V1 §3 traffic_sign,no,"Hộp đang gán biển tên phố, ngoài phạm vi traffic_sign.",confirmed_issue,Quang,007,nhom1_c06_quang.xml,27.16,0
+c06-04,c06,8,11,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Quang,009,nhom1_c06_quang.xml,,0
+c06-05,c06,11,10,lane,,,V1 §3–4,no,"Thấy vạch ở hai phía của vùng xe che, đã đánh occluded; không ghi lỗi thiếu cờ.",no_issue_seen,Quang,012,nhom1_c06_quang.xml,,1
+c06-06,c06,14,1,traffic_light,,,V1 §3–4,yes,Hộp đèn bên trái cụm đèn chính ghi pedestrian. Ảnh này không đủ rõ để phân biệt chắc với đèn phụ; kiểm các frame lân cận.,review_pending,Quang,015,nhom1_c06_quang.xml,21.72,0
+c06-07,c06,17,14,crosswalk,,,V1 §3–4,yes,"Đoạn vạch nhỏ giữa ô tô và xe máy, xác nhận có cùng lối với ID 13 không.",review_pending,Quang,018,nhom1_c06_quang.xml,,0
+c06-08,c06,19,12,drivable,,,V1 §3–4,yes,Vùng phủ lên một phần thân xe và xe máy ở mép; thống nhất giữ mặt đường nhìn thấy hay phần có thể chạy khi trống trước khi sửa.,review_pending,Quang,020,nhom1_c06_quang.xml,,0
+c07-01,c07,0,5,lane,,,V1 §3–4,yes,Vạch phía trái dài qua đoạn không thấy sơn rõ. Kiểm vạch thật hay đường kéo theo phối cảnh.,review_pending,Hùng,001,c07_manual_final.xml,,0
+c07-02,c07,3,2,traffic_light,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,004,c07_manual_final.xml,23.27,0
+c07-03,c07,6,0,traffic_sign,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,007,c07_manual_final.xml,15.95,0
+c07-04,c07,8,6,lane,,,V1 §3–4,no,Thấy hai đoạn sơn cùng hướng/tâm; đoạn nối giữa các vạch đứt có căn cứ trên mẫu.,no_issue_seen,Hùng,009,c07_manual_final.xml,,0
+c07-05,c07,11,3,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,012,c07_manual_final.xml,,0
+c07-06,c07,14,4,traffic_light,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,015,c07_manual_final.xml,25.37,0
+c07-07,c07,17,7,lane,,,V1 §3–4,yes,"Đoạn dài từ gần xe tới dải vạch mờ phía trước; so f16–f19, không gán thêm nếu không có dấu sơn làm căn cứ.",review_pending,Hùng,018,c07_manual_final.xml,,0
+c07-08,c07,19,3,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,020,c07_manual_final.xml,,0
+c08-01,c08,0,0,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,001,c08_manual_final.xml,,0
+c08-02,c08,3,0,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,004,c08_manual_final.xml,,0
+c08-03,c08,6,0,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,007,c08_manual_final.xml,,0
+c08-04,c08,8,0,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,009,c08_manual_final.xml,,0
+c08-05,c08,11,0,drivable,,,V1 §3–4,no,"Biên phải đi theo phần mặt đường cạnh xe, không vượt bó vỉa; chưa thấy lỗi rõ ở mẫu.",no_issue_seen,Hùng,012,c08_manual_final.xml,,0
+c08-06,c08,14,0,drivable,,,V1 §3–4,no,Biên phải nhất quán với lối đi trong chuỗi ảnh đã xem; chưa thấy lỗi rõ ở mẫu.,no_issue_seen,Hùng,015,c08_manual_final.xml,,0
+c08-07,c08,17,0,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,018,c08_manual_final.xml,,0
+c08-08,c08,19,0,drivable,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Hùng,020,c08_manual_final.xml,,0
+c09-01,c09,0,0,drivable,,,V1 §3–4,no,"Polygon theo mặt đường, không thấy vượt khỏi ranh giới hợp lệ. Xe hiện diện không tự làm mất drivable.",no_issue_seen,Dũng,001,Dung-c09.xml,,0
+c09-02,c09,3,3,traffic_light,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Dũng,004,Dung-c09.xml,23.29,0
+c09-03,c09,6,2,lane,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Dũng,007,Dung-c09.xml,,0
+c09-04,c09,8,4,traffic_light,,,V1 §3–4,yes,"Ánh đèn chói. Kiểm hộp bám vỏ đèn, không lấy quầng sáng; chưa kết luận gộp hay tách.",review_pending,Dũng,009,Dung-c09.xml,27.63,0
+c09-05,c09,11,1,lane,,,V1 §3–4,no,Polyline bám vệt sơn mờ vẫn nhìn thấy được ở ảnh gốc.,no_issue_seen,Dũng,012,Dung-c09.xml,,0
+c09-06,c09,14,0,drivable,,,V1 §3–4,no,Polygon theo hướng mặt đường. Việc đè qua phần xe che không tự chứng minh lỗi theo định nghĩa vùng xe chạy khi đường trống.,no_issue_seen,Dũng,015,Dung-c09.xml,,0
+c09-07,c09,17,5,traffic_light,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Dũng,018,Dung-c09.xml,17.0,0
+c09-08,c09,19,1,lane,,,V1 §3–4,no,Không thấy lỗi rõ tại nhãn/frame được chọn; không suy rộng ra cả clip.,no_issue_seen,Dũng,020,Dung-c09.xml,,0
+c10-01,c10,0,5,crosswalk,,chưa ánh xạ,V1 §3 crosswalk,no,"Vùng khoanh chạy ngang thân xe và mặt đường giữa hai xe, không nhận ra vạch qua đường tại vị trí này.",confirmed_issue,Hương,001,c10_labels.xml,,0
+c10-02,c10,3,3,drivable,,,V1 §3–4,yes,Vùng direct phủ sang thân xe bên phải tại f03; chốt cách xử lý phần che khuất với guideline owner.,review_pending,Hương,004,c10_labels.xml,,0
+c10-03,c10,6,0,lane,QC1-04,chính,V1 §3 lane,no,Vạch polyline kéo lệch tâm và kéo dài xuống phần không có dấu sơn đủ căn cứ.,confirmed_issue,Hương,007,c10_labels.xml,,0
+c10-04,c10,8,4,drivable,,,V1 §3–4,yes,Vùng alternative đi qua thân xe trắng; kiểm ranh giới theo quy tắc nhóm về phần che.,review_pending,Hương,009,c10_labels.xml,,0
+c10-05,c10,11,5,crosswalk,,chưa ánh xạ,V1 §3 crosswalk,no,"Cùng track 5: vùng khoanh qua các đuôi xe, không có vạch xác định được trong vùng.",confirmed_issue,Hương,012,c10_labels.xml,,0
+c10-06,c10,14,1,lane,QCV-24,chính,V1 §3 lane; §4 T02,no,"Polyline nằm trên thân ô tô, occluded=0. Dừng nhãn nếu không còn xác định được cùng vạch; nếu chỉ che một phần có căn cứ, đánh occluded.",confirmed_issue,Hương,015,c10_labels.xml,,0
+c10-07,c10,17,3,drivable,,,V1 §3–4,yes,Vùng direct cắt thân hai xe; rà lại biên phần mặt đường nhìn thấy.,review_pending,Hương,018,c10_labels.xml,,0
+c10-08,c10,19,5,crosswalk,,chưa ánh xạ,V1 §3 crosswalk,no,"Cùng track 5: vùng khoanh lên đuôi xe nổi rõ, không có căn cứ nhận ra cùng vạch qua đường tại vị trí này.",confirmed_issue,Hương,020,c10_labels.xml,,0
+c03-B01,c03,4,4,traffic_sign,,,V1 §3–4,yes,"Biển bị gương/xe che, khó phân nhóm từ frame này; xem các frame lân cận trước khi xác nhận.",review_pending,Trại,005,Trai-c03.xml,19.0,1
+c04-B02,c04,10,8,traffic_sign,,,V1 §3–4,yes,Hộp đủ 15 px nhưng chưa xác nhận được mặt biển hay vật thể quay lưng trong ảnh này.,review_pending,Trại,011,Trai-c04.xml,18.74,0
+c04-B03,c04,7,6,traffic_sign,,,V1 §3–4,no,"Biển cấm rõ, hộp ôm mặt biển và cao hơn 15 px.",no_issue_seen,Trại,008,Trai-c04.xml,30.76,0
+c04-B04,c04,3,1,traffic_light,,,V1 §3–4,no,"Hộp bám vỏ đèn riêng, thấy màu xanh, đạt ngưỡng kích thước.",no_issue_seen,Trại,004,Trai-c04.xml,47.91,0
+c05-B05,c05,5,0,traffic_sign,,,V1 §3–4,no,"Biển cảnh báo rõ, hộp bám mặt biển, đủ kích thước.",no_issue_seen,Quang,006,nhom1_c05_quang.xml,62.4,0
+c05-B06,c05,10,4,traffic_sign,,,V1 §3–4,no,Biển có căn cứ và đủ kích thước; không xác nhận được nhóm cụ thể từ độ nét.,no_issue_seen,Quang,011,nhom1_c05_quang.xml,18.98,0
+c06-B07,c06,8,4,traffic_light,,,V1 §3–4,no,Thấy cụm đèn riêng bên phải; chưa thấy lỗi hình hộp hoặc vượt ngưỡng.,no_issue_seen,Quang,009,nhom1_c06_quang.xml,19.36,0
+c06-B08,c06,8,9,traffic_sign,QC1-10,chính,V1 §3 traffic_sign,no,"Hộp thứ hai trên cùng cột cũng là biển tên phố, ngoài phạm vi.",confirmed_issue,Quang,009,nhom1_c06_quang.xml,25.73,0
+c06-B09,c06,8,3,traffic_light,,,V1 §3–4,no,Thấy vỏ cụm riêng ở rìa phải; màu ghi unknown phù hợp khi không xác định được.,no_issue_seen,Quang,009,nhom1_c06_quang.xml,39.67,0
+c07-B10,c07,10,1,traffic_sign,,,V1 §3–4,no,"Biển xanh tròn riêng dưới biển đỏ, hộp 16,54 px; giữ tại frame này.",no_issue_seen,Hùng,011,c07_manual_final.xml,16.54,0
+c10-B11,c10,6,2,lane,,,V1 §3–4,yes,"Đã ghi occluded. Tuy nhiên phần vạch bị che nhiều, cần xác nhận lại cùng ID ở frame trước/sau.",review_pending,Hương,007,c10_labels.xml,,1
